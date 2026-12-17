@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://trails-taxonomy.org/</loc>
@@ -7,16 +7,150 @@
     <loc>https://trails-taxonomy.org/Taxonomy_Manuscript.pdf</loc>
   </url>
   <url>
-    <loc>https://trails-taxonomy.org/mechanisms.html</loc>
-  </url>
-  <url>
-    <loc>https://trails-taxonomy.org/mechanism-details.html</loc>
-  </url>
-  <url>
     <loc>https://trails-taxonomy.org/blog/</loc>
   </url>
   <url>
     <loc>https://trails-taxonomy.org/blog/elicit-aspire-trails-assessment.html</loc>
   </url>
+  <url>
+    <loc>https://trails-taxonomy.org/cite/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/guides/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/guides/evaluation-checklist/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/guides/glossary/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/guides/llm-as-a-judge/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/guides/reproducibility/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms.html</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/agentic-workflow-instability/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/connecting-related-evidence/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/context-compaction/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/context-prompt-contamination/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/context-removal-truncation/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/context-segmentation/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/custom-instructions/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/document-conversion-distortion/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/evidence-extraction-misattribution/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/few-shot-example-bias/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/input-modality-conversion/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/integration-rule-application/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/label-leakage/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/llm-hallucinated-citations/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/llm-model-version-drift/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/llm-non-determinism/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/llm-prompt-sensitivity/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/llm-rationale-unfaithfulness/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/llm-routing-variability/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/long-context-position-length/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/loss-of-instructions/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/multiple-tasks/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/option-label-selection/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/output-completeness-failure/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/output-format-failures/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/persona-prompting/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/personalisation-user-history/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/retrieval-contamination-online-influence/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/retrieval-variability/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/source-embedded-instructions/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/source-label-effects/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/source-writing-format-effects/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/stochastic-sampling-decoding-seed/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/surface-cue-substitution/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/sycophancy-user-influence/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/task-component-integration/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/tokenisation-effects/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/training-data-contamination/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/unchecked-assumptions/</loc>
+  </url>
+  <url>
+    <loc>https://trails-taxonomy.org/mechanisms/verification-representation-distortion/</loc>
+  </url>
 </urlset>
-

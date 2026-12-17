@@ -1,4 +1,7 @@
 ## TRAILS AIMS
+
+**Website:** https://trails-taxonomy.org/ — explore the 38 mechanisms, plain-language guides and how to cite the taxonomy.
+
 The TRAILS (Taxonomy of Reliability And Instability in LLM-assisted evidence Synthesis) project aims to create a taxonomy of how large language models (LLMs) can fail when making judgement calls in evidence synthesis read-and-evaluate tasks, like screening (included vs excluded) or risk-of-bias assessment (high risk vs low risk). That includes giving different judgments on repeated runs, and also giving repeated judgments that are still misleading. For each failure mechanism, we map out how to test it and mitigate it.
 
 This repository contains the preprint and supporting materials for a taxonomy of failure mechanisms affecting LLMs used for read-and-evaluate tasks.
@@ -34,6 +37,10 @@ This research builds on work evaluating LLMs for systematic review critical appr
 
 ## COCHRANE COLLOQUIUM 2026
 Carole Lunny has been an invited to present the taxonomy at a the 2026 Cochrane Methods Symposium which is the first day of the Cochrane Colloquium (December 7th) in Poland, and on how evidence synthesis researchers can detect and test failures in LLM-based judgement tasks.
+
+## WEBSITE MAINTENANCE
+
+The public site uses static HTML and is deployed with GitHub Pages. Each of the 38 mechanisms has its own page under `mechanisms/`, plus two pages for H.7 sub-mechanisms. The technical compilation at `mechanism-details.html` remains available for old links and references but is excluded from indexing to reduce duplication. When revising taxonomy content, update both the compilation and affected individual pages and their summaries, and run `python scripts/update_sitemap.py` to regenerate `sitemap.xml`. See `SEO_NEXT_STEPS.md`.
 
 ## CONTACT
 Carole Lunny, PhD
